@@ -1,0 +1,9 @@
+[package]
+name = "mdview"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+comrak = "1.4.0"
+serde_json = "1.0.157"
+tiny_http = "0.12.0"
